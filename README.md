@@ -5,7 +5,7 @@ Hello There👋,
 #### I am an AWS Data Engineer with nearly 4 years of experience, specialising in SCADA, cloud-native platforms, real-time streaming architectures, and AI-driven data solutions.
 ![Profile views](https://komarev.com/ghpvc/?username=ShubhanshuJha)
 
-I am Shubhanshu from Hyderabad, India, currently working as a Data Engineer at D. E. Shaw Renewable Investment. With nearly 4 years of experience, I build and scale distributed ETL/ELT systems across enterprise cloud ecosystems. Recently, I have focused on engineering real-time data ingestion pipelines and building advanced RAG and Agentic AI pipelines utilizing AWS, LLMs, FastAPI, and prompt engineering. I enjoy learning new technologies, writing technical blogs, and solving complex problems with scalable, low-latency data solutions.
+I am Shubhanshu from Bihar, India, currently working as a Data Engineer at D. E. Shaw Renewable Investment in Hyderabad. With nearly 4 years of experience, I build and scale distributed ETL/ELT systems across enterprise cloud ecosystems. Recently, I have focused on engineering real-time data ingestion pipelines and building advanced RAG and Agentic AI pipelines utilizing AWS, LLMs, FastAPI, and prompt engineering. I enjoy learning new technologies, writing technical blogs, and solving complex problems with scalable, low-latency data solutions.
 
 * Data Engineer at DESRI
 * Ex-Data Engineer at Zelestra, Vestas & Utopus Insights
