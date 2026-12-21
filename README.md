@@ -7,7 +7,7 @@ Hello There👋,
 
 I am Shubhanshu from Hajipur, Bihar, India, currently working as a Data Engineer at D. E. Shaw Renewable Investment in Hyderabad, Telangana, India. With nearly 4 years of experience, I build and scale distributed ETL/ELT systems across enterprise cloud ecosystems. Recently, I have focused on engineering real-time data ingestion pipelines and building advanced RAG and Agentic AI pipelines utilizing AWS, LLMs, FastAPI, and prompt engineering. I enjoy learning new technologies, writing technical blogs, and solving complex problems with scalable, low-latency data solutions.
 
-* Data Engineer at DESRI
+* SCADA & Data Engineer at DESRI
 * Ex-Data Engineer at Zelestra, Vestas & Utopus Insights
 * B.Tech in Information Technology (CGPA: 9.06)
 * Google Kick Start 2022 - Round H Global Rank: 1,037 (AIR: 980)
